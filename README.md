@@ -27,4 +27,4 @@ python3 -I verify_wet.py
 
 [Allgemeiner Test](criterion_output.txt) · [Trockene Fluide](dry_output.txt) · [Wandsimulation](walls_output.txt) · [Suspension und Membran](wet_output.txt) · [Arbeitsprotokoll](log.md)
 
-Der Katalog sieht Expertenbegutachtung vor. Eine offizielle Entscheidung liegt für diesen lokalen Beitrag noch aus.
+Physics Commons führt [Beitrag #123](https://github.com/OpenRSI-Foundation/physics-commons/issues/123) am 23. Dezember 2026 mit dem Status **AI-checked**.
